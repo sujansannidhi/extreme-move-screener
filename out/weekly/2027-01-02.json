@@ -1,0 +1,165 @@
+{
+ "date": "2027-01-02",
+ "params_before": {
+  "version": 2,
+  "updated": "2026-10-24",
+  "long": {
+   "enabled": true,
+   "k": 3,
+   "target_atr": 0.25,
+   "max_days": 5,
+   "rank_by": "dollar_vol20",
+   "paused": true
+  },
+  "short": {
+   "enabled": false,
+   "k": 3,
+   "target_atr": 0.25,
+   "max_days": 5,
+   "rank_by": "ret_5",
+   "paused": false
+  }
+ },
+ "actions": [],
+ "accuracy": {
+  "last40": {
+   "n": 40,
+   "win": 0.675,
+   "avg": -0.00433,
+   "worst": -0.1185,
+   "p05": -0.096
+  },
+  "last13w": {
+   "n": 193,
+   "win": 0.751,
+   "avg": -0.0171,
+   "worst": -0.8998,
+   "p05": -0.1731
+  },
+  "expectation": {
+   "win": 0.83,
+   "avg_lo": 0.003,
+   "avg_hi": 0.006
+  },
+  "status": "WATCH"
+ },
+ "retune_table": [
+  {
+   "target_atr": 0.25,
+   "max_days": 3,
+   "n": 371,
+   "win": 0.717,
+   "avg": -0.00795
+  },
+  {
+   "target_atr": 0.25,
+   "max_days": 5,
+   "n": 369,
+   "win": 0.767,
+   "avg": -0.00934
+  },
+  {
+   "target_atr": 0.5,
+   "max_days": 3,
+   "n": 371,
+   "win": 0.617,
+   "avg": -0.00838
+  },
+  {
+   "target_atr": 0.5,
+   "max_days": 5,
+   "n": 368,
+   "win": 0.677,
+   "avg": -0.01016
+  },
+  {
+   "target_atr": 0.75,
+   "max_days": 3,
+   "n": 370,
+   "win": 0.554,
+   "avg": -0.00716
+  },
+  {
+   "target_atr": 0.75,
+   "max_days": 5,
+   "n": 367,
+   "win": 0.597,
+   "avg": -0.01046
+  }
+ ],
+ "short_retest": {
+  "stats": {
+   "n": 744,
+   "win": 0.895,
+   "avg": 0.00545,
+   "worst": -0.8892,
+   "p05": -0.0971
+  },
+  "passes": false,
+  "bar": "avg \u2265 +0.5%, \u226580% profitable, no loss worse than \u221235%, \u2265100 trades"
+ },
+ "mistakes": {
+  "n_losers": 48,
+  "n_winners": 145,
+  "patterns": [
+   {
+    "key": "ret_5",
+    "feature": "5-day gain",
+    "losers": 0.12119526333012026,
+    "winners": 0.057763641825630783,
+    "gap": 0.5460024993585937
+   },
+   {
+    "key": "ret_20",
+    "feature": "20-day gain",
+    "losers": 0.10587712261477128,
+    "winners": 0.20001761233295237,
+    "gap": -0.38203351301401933
+   },
+   {
+    "key": "ret_60",
+    "feature": "60-day gain",
+    "losers": 0.29573777003217455,
+    "winners": 0.5927193093315245,
+    "gap": -0.31589915581218386
+   }
+  ],
+  "worst": [
+   {
+    "date": "2026-11-11",
+    "symbol": "SNDK",
+    "ret": -0.8998077037953619
+   },
+   {
+    "date": "2026-10-28",
+    "symbol": "LITE",
+    "ret": -0.4461950833578024
+   },
+   {
+    "date": "2026-10-29",
+    "symbol": "LITE",
+    "ret": -0.3598552991554657
+   }
+  ]
+ },
+ "params_after": {
+  "version": 2,
+  "updated": "2026-10-24",
+  "long": {
+   "enabled": true,
+   "k": 3,
+   "target_atr": 0.25,
+   "max_days": 5,
+   "rank_by": "dollar_vol20",
+   "paused": true
+  },
+  "short": {
+   "enabled": false,
+   "k": 3,
+   "target_atr": 0.25,
+   "max_days": 5,
+   "rank_by": "ret_5",
+   "paused": false
+  }
+ }
+}
